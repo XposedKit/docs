@@ -1,6 +1,7 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
+  base: "./",
   srcDir: "docs",
   title: "XposedKit",
   description: "Documentation for XposedKit",
