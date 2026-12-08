@@ -8,10 +8,10 @@ hero:
   tagline: Build Xposed modules with ease
   actions:
     - theme: brand
-      text: Markdown Examples
-      link: /markdown-examples
+      text: Getting Started
+      link: ./guide/getting-started
     - theme: alt
-      text: API Examples
-      link: /api-examples
+      text: Github
+      link: https://github.com/XposedKit/XposedKit
 ---
 
