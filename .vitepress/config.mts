@@ -1,30 +1,26 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
   srcDir: "docs",
-  
   title: "XposedKit",
   description: "Documentation for XposedKit",
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
-    ],
-
-    sidebar: [
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
-        ]
-      }
-    ],
-
     socialLinks: [
       { icon: 'github', link: 'https://github.com/XposedKit/XposedKit' }
     ]
+  },
+  locales: {
+    'en': {
+      label: 'English',
+      lang: 'en'
+    },
+    'zh-cn': {
+      label: '简体中文',
+      lang: 'zh-Hans'
+    },
+    'zh-tw': {
+      label: '繁體中文',
+      lang: 'zh-Hant'
+    }
   }
 })
