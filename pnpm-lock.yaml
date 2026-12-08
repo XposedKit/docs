@@ -184,6 +184,10 @@ settings:
 importers:
 
   .:
+    dependencies:
+      vue:
+        specifier: ^3.5.47
+        version: 3.5.47
     devDependencies:
       vitepress:
         specifier: 2.0.0-alpha.21
