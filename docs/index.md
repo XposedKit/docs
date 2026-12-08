@@ -1,0 +1,18 @@
+---
+layout: false
+---
+
+<script setup>
+import { onMounted } from 'vue'
+import { useData, useRouter } from 'vitepress'
+
+const { site } = useData()
+const router = useRouter()
+
+onMounted(() => {
+  const locales = Object.keys(site.value.locales)
+  var preferred = localStorage.getItem('preferred-language')
+  if (locales.length && !locales.includes(preferred)) preferred = null
+  router.go(`/${preferred || locales[0]}/`)
+})
+</script>
