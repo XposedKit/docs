@@ -8,7 +8,7 @@ hero:
   actions:
     - theme: brand
       text: Getting Started
-      link: ./guide/getting-started
+      link: ./intro/getting-started
     - theme: alt
       text: Github
       link: https://github.com/XposedKit/XposedKit
